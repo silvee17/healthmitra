@@ -1,0 +1,5 @@
+com\example\healthmitra\controller\DashboardController.class
+com\example\healthmitra\HealthMitraApplication.class
+com\example\healthmitra\repository\VitalsRepository.class
+com\example\healthmitra\model\UserVitals.class
+com\example\healthmitra\controller\ChatController.class

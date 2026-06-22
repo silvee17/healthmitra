@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthMitra Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="mobile-container">
+        <div class="header">HealthMitra AI 🩺</div>
+        <div class="content" style="display: flex; flex-direction: column; justify-content: center;">
+            <h2 style="text-align: center; color: #333;">Welcome Dost</h2>
+            <input type="text" id="userId" placeholder="Enter your Phone Number / ID">
+            <button onclick="login()">Enter Dashboard</button>
+            <a href="admin-dashboard.html" style="text-align: center; display: block; margin-top: 20px; color: #666;">Admin Login</a>
+        </div>
+    </div>
+    <script>
+        function login() {
+            const id = document.getElementById('userId').value;
+            if(id) {
+                localStorage.setItem('healthMitraId', id);
+                window.location.href = 'user-dashboard.html';
+            }
+        }
+    </script>
+</body>
+</html>

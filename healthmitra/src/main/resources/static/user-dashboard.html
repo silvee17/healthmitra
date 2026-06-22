@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - HealthMitra</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="mobile-container">
+        <div class="header">My Vitals</div>
+        <div class="content">
+            <div style="display:flex; gap:10px;">
+                <input type="number" id="hr" placeholder="Heart Rate">
+                <input type="number" id="bs" placeholder="Blood Sugar">
+            </div>
+            <input type="text" id="bp" placeholder="Blood Pressure (e.g. 120/80)">
+            <button onclick="saveVitals()">Log Vitals</button>
+
+            <canvas id="vitalsChart" height="200"></canvas>
+
+            <hr style="margin: 20px 0; border: 0.5px solid #ddd;">
+            
+            <h3>AI Health Assistant</h3>
+            <div id="chatBox" class="chat-box"></div>
+            <div style="display:flex; gap:5px;">
+                <input type="text" id="chatInput" placeholder="Describe symptoms...">
+                <button onclick="sendMessage()" style="width: 80px;">Send</button>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Logout</a>
+        </div>
+    </div>
+    <script src="js/charts.js"></script>
+    <script src="js/chat.js"></script>
+</body>
+</html>
