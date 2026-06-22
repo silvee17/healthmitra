@@ -24,8 +24,8 @@ public class DashboardController {
         return ResponseEntity.ok(saved);
     }
 
-    @GetMapping("/{userId}")
-    public ResponseEntity<List<UserVitals>> getVitals(@PathVariable String userId) {
-        return ResponseEntity.ok(repository.findByUserIdOrderByRecordedAtDesc(userId));
-    }
+   @GetMapping("/{userId}")
+public ResponseEntity<List<UserVitals>> getVitals(@PathVariable Long userId) { // Yahan Long change kiya
+    return ResponseEntity.ok(repository.findByUserIdOrderByRecordedAtDesc(userId));
+}
 }

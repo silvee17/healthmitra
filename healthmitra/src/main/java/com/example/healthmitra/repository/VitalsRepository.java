@@ -10,5 +10,7 @@ import java.util.List;
 public interface VitalsRepository extends JpaRepository<UserVitals, Long> {
     
     // Spring Boot automatically writes the SQL to fetch a user's health history, sorted by newest first!
-    List<UserVitals> findByUserIdOrderByRecordedAtDesc(String userId);
+    //List<UserVitals> findByUserIdOrderByRecordedAtDesc(String userId);
+    //List<UserVitals> findByUserIdOrderByRecordedAtDesc(Long userId);
+   List<UserVitals> findByUserIdOrderByRecordedAtDesc(Long userId);
 }
